@@ -203,6 +203,6 @@ SQL | Python | Pandas | NumPy | Power BI | DAX | Data Cleaning | Financial Analy
 
 **Hemangi Manjrekar**
 
-Aspiring Data Analyst | SQL | Python | Power BI | Excel
+ Data Analyst | SQL | Python | Power BI | Excel
 
 [GitHub Portfolio](https://github.com/hemangi-analytics)
